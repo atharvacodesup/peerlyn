@@ -51,7 +51,7 @@ export function Explore() {
     if (!matchesSearch) return false;
 
     if (selectedColleges.length > 0 && !selectedColleges.includes(profile.college)) return false;
-    if (selectedSkills.length > 0 && !selectedSkills.some(s => profile.skills.includes(s))) return false;
+    if (selectedSkills.length > 0 && !selectedSkills.every(s => profile.skills.includes(s))) return false;
     
     return true;
   });

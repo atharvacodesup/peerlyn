@@ -74,19 +74,6 @@ export function Auth() {
             <Input type="password" placeholder="••••••••" required />
           </div>
 
-          {!isLogin && (
-            <motion.div initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }} className="grid grid-cols-2 gap-4">
-              <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1">College</label>
-                <Input type="text" placeholder="e.g. KIT" required />
-              </div>
-              <div>
-                <label className="block text-sm font-medium text-slate-700 mb-1">Year</label>
-                <Input type="text" placeholder="e.g. 3rd Year" required />
-              </div>
-            </motion.div>
-          )}
-
           <Button type="submit" className="w-full h-12 text-base rounded-xl mt-6">
             {isLogin ? 'Sign In' : 'Create Account'}
           </Button>
